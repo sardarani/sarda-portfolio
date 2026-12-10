@@ -1,16 +1,53 @@
-# Sarda's Portfolio (2D)
+<p align="center">
+  <img src=".github/banner.jpg" alt="Sarda, product designer, smiling and sitting cross-legged on a retro monitor that says: Hiring? Available for work" width="100%">
+</p>
 
-A hand-illustrated 2D portfolio: a hero with an About section, a bookshelf of four case studies, and a contact footer.
+<h1 align="center">Sarda’s portfolio</h1>
 
-- `index.html` lists every version.
-- `hero/` holds the page versions. `hero-contact.html` is the latest; `hero-white.html` and `hero-scroll.html` are variants; `hero.html` and `hero-blink.html` are earlier ones.
-- `bookshelf/bookshelf.html` is the standalone case-study bookshelf.
-- `screenshots/` holds design-review screenshots.
+<p align="center">
+  Product designer with 2+ years of making products click.<br>
+  Before that, a lab coat in biotech. Available for work.
+</p>
 
-Each HTML file is self-contained (images inlined), so open it directly in a browser.
+<p align="center">
+  <a href="https://cal.com/uxsarda/30min"><b>Let’s talk</b></a> ·
+  <a href="https://www.linkedin.com/in/kumari-sarda-rani">LinkedIn</a> ·
+  <a href="https://x.com/ranisarda19">X</a>
+</p>
 
-## Case studies
-- Valentine with Zepto
-- Trial to paid conversion 8% to 35% (Professor Curious)
-- Skill Proof
-- Reimagining Mock Exam to Bring 2x Daily Users (ZuAI)
+## Selected work
+
+| Project | What it is |
+| --- | --- |
+| [Valentine with Zepto](https://medium.com/design-bootcamp/crafting-love-through-ai-valentine-with-zepto-a-ux-case-study-25168d1378d0) | Crafting love through AI |
+| [ZuAI](https://www.behance.net/gallery/257690619/Mock-exam-Students-Finish) | Reimagining mock exams to bring 2x daily users |
+| [Skill Proof](https://skillprooof.vercel.app/) | Live product |
+| [Professor Curious](https://www.behance.net/gallery/257505739/Reducing-the-value-gap-Trial-conversion-8-to-35) | Trial to paid conversion, from 8% to 35% |
+
+## Deploy on Vercel
+
+1. In Vercel, choose **Add New → Project** and import this repo.
+2. Leave every setting as it is and press **Deploy**.
+
+It is a plain static site, so there is nothing to build or install. Every push to `main` goes live on its own.
+
+## Run it on your computer
+
+```bash
+npm start
+```
+
+Then open http://localhost:3000
+
+## What’s inside
+
+```text
+index.html      the whole site
+assets/         images and fonts
+favicon.ico     browser tab icon
+package.json    only for npm start
+```
+
+To change the picture people see when the link is shared, replace `assets/img/share.jpg` (1200 x 630, keep the important part in the middle square).
+
+Fonts are Geist and Geist Serif by Vercel, under the [SIL Open Font License](assets/fonts/Geist-OFL.txt).
